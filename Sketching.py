@@ -2,7 +2,6 @@ import cv2
 import matplotlib.pyplot as plt
 
 input_img = cv2.imread('Couple.jpg')
-# تحويل الألوان للتعامل الصحيح مع مكتبة العرض
 input_rgb = cv2.cvtColor(input_img, cv2.COLOR_BGR2RGB)
 
 grey_img = cv2.cvtColor(input_img, cv2.COLOR_BGR2GRAY)
